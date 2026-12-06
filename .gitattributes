@@ -3,6 +3,7 @@
 
 # Preserve binary assets without line-ending conversion.
 *.png binary
+*.gif binary
 *.jpg binary
 *.jpeg binary
 *.ico binary
